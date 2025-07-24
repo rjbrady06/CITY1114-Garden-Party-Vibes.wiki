@@ -1,0 +1,1 @@
+Flowcharts for gameplay and major mechanics
