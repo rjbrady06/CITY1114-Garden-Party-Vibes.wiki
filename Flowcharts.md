@@ -9,3 +9,6 @@
 
 ## Bap and Sauce choices ##
 ![Flowchart (1)](https://github.com/user-attachments/assets/80e617e8-0ee3-4e09-99b0-35ae17fa6c12)
+
+## Pause Menu ##
+<img width="1264" height="1441" alt="image" src="https://github.com/user-attachments/assets/fbc23e54-8cff-4c5a-91cc-fef469b04f79" />
