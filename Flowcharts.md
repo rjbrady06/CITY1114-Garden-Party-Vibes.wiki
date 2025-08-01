@@ -6,3 +6,6 @@
 
 ## Grill ##
 ![Flowchart](https://github.com/user-attachments/assets/6014df94-219a-4994-b700-58d522f4e35d)
+
+## Bap and Sauce choices ##
+![Flowchart (1)](https://github.com/user-attachments/assets/80e617e8-0ee3-4e09-99b0-35ae17fa6c12)
