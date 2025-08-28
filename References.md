@@ -1,5 +1,9 @@
 ## References ## 
 
+Cooking Mama(2006) | Cooking Mama | Available at: https://www.cookingmama.com/index.html?en (Accessed 24th July 2025)
+
+Cooking Fever(2014) | Cooking Fever | Available at: https://play.google.com/store/apps/details?id=com.nordcurrent.canteenhd&hl=en_GB | (Accessed 24th July 2025)
+
 Design And Deploy(2022) | RPG Hero Cafe | Available at: https://www.youtube.com/watch?v=WGGAckunBcQ&list=PL4UezTfGBADCM8bLMYsiV0rzqOCD7XcEe | (Accessed 13th August 2025) 
 
 Game Dev Guide(2019) | How to create Progress Bars | Available at: https://www.youtube.com/watch?v=J1ng1zA3-Pk&t=237s&ab_channel=GameDevGuide | (Accessed 22nd August 2025) 
@@ -13,6 +17,10 @@ Kay Lousberg(2024) | Restaurant Bits | Available at: https://poly.pizza/bundle/R
 Kenney(2022) | Bacon | Available at: https://poly.pizza/m/bl0D6P8vnf | (Accessed 11th August 2025)
 
 Kenney(2022) | Cheese Cut | Available at: https://poly.pizza/m/Z4BmZzAdcv | (Accessed 11th August 2025)
+
+Steam(N.D.) | Overcooked | Available at: https://store.steampowered.com/app/448510/Overcooked/ | (Accessed 24th July 2025)
+
+Steam(N.D.) | One-armed cook | Available at: https://store.steampowered.com/app/1977530/Onearmed_cook/ | (Accessed 24th July 2025)
 
 Poly By Google(2017) | Barbecue | Available at: https://poly.pizza/m/2RnsxiNMppu | (Accessed 11th August 2025) 
 
