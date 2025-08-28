@@ -1,4 +1,6 @@
 ## Main Menu ##
+
+
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -33,6 +35,8 @@ public class MainMenu : MonoBehaviour
 
 
 ## Pause Menu ##
+
+
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -80,7 +84,10 @@ public class PauseMenu : MonoBehaviour
     }
 }
 
+
 ## Game Over Screen ##
+
+
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -142,7 +149,11 @@ public class GameOver : MonoBehaviour
         Debug.Log("Exiting to main menu");
     }
 }
+
+
 ## Congratulations screen ##
+
+
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -206,7 +217,10 @@ public class CongratsScript : MonoBehaviour
     }
 }
 
+
 ## Score UI ##
+
+
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -242,7 +256,11 @@ public class ScoreUI : MonoBehaviour
     
 }
 
+
+
 ## Game Flow ##
+
+
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -419,7 +437,11 @@ public class GameFlow : MonoBehaviour
         orderCompleted[index] = false;
     }
 }
+
+
 ## Click Place ##
+
+
 using System.Collections;
 using System.Collections.Generic;
 using System.Runtime.CompilerServices;
@@ -465,7 +487,11 @@ public class ClickPlace : MonoBehaviour
     }
 }
 
+
+
 ## meatcon ##
+
+
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -492,7 +518,11 @@ public class meatcon : MonoBehaviour
             Instantiate(cloneObj, new Vector3(0f, 1.2f, .6f), cloneObj.rotation);
     }
 }
+
+
 ## ServePlate ##
+
+
 using System.Collections;
 using System.Collections.Generic;
 using TMPro;
@@ -576,7 +606,10 @@ public class ServePlate : MonoBehaviour
     }
 }
 
+
 ## OrderTrigger ##
+
+
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -661,7 +694,10 @@ public class OrderTrigger : MonoBehaviour
     }
 }
 
+
 ## CustomerAI ##
+
+
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -795,7 +831,10 @@ public class CustomerAI : MonoBehaviour
     }
 }
 
+
 ## AIManager ##
+
+
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
