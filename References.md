@@ -16,6 +16,8 @@ Kenney(2022) | Cheese Cut | Available at: https://poly.pizza/m/Z4BmZzAdcv | (Acc
 
 Poly By Google(2017) | Barbecue | Available at: https://poly.pizza/m/2RnsxiNMppu | (Accessed 11th August 2025) 
 
+The Game Dev Cave(2022) | How to make a randomly walking AI in Unity | Avialable at: https://www.youtube.com/watch?v=-Iwsz4gdgyQ&ab_channel=TheGameDevCave | (Accessed 22nd August 2025)
+
 Unity Discussions(2016) | Declaring variable as var | Available at: https://discussions.unity.com/t/declaring-a-variable-as-var-in-c/618872 | (Accessed 17th August 2025)
 
 Unity Learn(2021) | Lists and Dictionaries | Available at: https://learn.unity.com/tutorial/lists-and-dictionaries | (Accessed 17th August 2025) 
@@ -25,3 +27,7 @@ Unity Discussions(2024) | Navmesh not baking correctly | Available at: https://d
 Unity Discussions(2012) | Simple Timer | Available at: https://discussions.unity.com/t/simple-timer/56201 | (Accessed 22nd August 2025)  
 
 Unity Discussions(2018) | GAME OVER WITH SCORE? | Available at: https://discussions.unity.com/t/game-over-with-score/713402 | (Accessed 27th August 2025)
+
+Unity Documentation(N.D.) | Unity - Scripting API: Object.Instantiate | Available at: https://docs.unity3d.com/ScriptReference/Object.Instantiate.html | (Accessed 22nd August 2025)
+
+Unity Discussions(2017) | Making Sprite Disappear on Trigger | Available at: https://discussions.unity.com/t/making-sprite-disappear-on-trigger/191338 | (Accessed 22nd August 2025)
